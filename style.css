@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+:root {
+  --bg: #d8cbe5;
+  --card: #2cb8bb;
+  --accent: #550894;
+  --text: #000000;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.portfolio-container {
+  padding-top: 80px;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(92, 8, 157, 0.95);
+  z-index: 1000;
+}
+
+.nav-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-name {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-role {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.hero-description {
+  max-width: 600px;
+  margin: 15px auto;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 32px;
+  background: var(--accent);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+.intro-grid,
+.skills-grid,
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+
+.card,
+.skill-card,
+.stat-card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+
+.tag {
+  display: inline-block;
+  margin: 6px 6px 0 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(0, 189, 246, 0.15);
+  color: var(--accent);
+  font-size: 14px;
+}
+
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
